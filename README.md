@@ -8,6 +8,8 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+![Binary-Power Campus Wallet Banner](./assets/banner.png)
+
 💳 **Paycell Campus Wallet Simulation — Codenight Case: QR Payment, Split Bill, Budget & Cashback**
 
 This project was developed during a Codenight Case event to simulate a Paycell-like digital wallet experience. It focuses on core financial flows designed to simplify managing daily expenses in a campus scenario.
